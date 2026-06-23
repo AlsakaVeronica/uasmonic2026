@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengendalian Diri dalam Perspektif Hadis Nabi</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            background-color: #f4f6f9;
+        }
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        .logo {
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        nav {
+            display: flex;
+            gap: 15px;
+        }
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropbtn {
+            background-color: #388e3c;
+            color: white;
+            padding: 10px 15px;
+            font-size: 14px;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+        .dropbtn:hover {
+            background-color: #1b5e20;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #ffffff;
+            min-width: 250px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .dropdown-content a {
+            color: #333;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            font-size: 13px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .dropdown-content a:hover {
+            background-color: #f1f1f1;
+            color: #2e7d32;
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        .home-btn {
+            background-color: #ffffff;
+            color: #2e7d32;
+            padding: 10px 15px;
+            text-decoration: none;
+            font-size: 14px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        .home-btn:hover {
+            background-color: #e8f5e9;
+        }
+        .container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        iframe {
+            border: none;
+            width: 100%;
+            height: 100%;
+            background: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">E-Book Studi Tematik</div>
+    <nav>
+        <a href="cover.html" target="contentFrame" class="home-btn">Beranda / Cover</a>
+        
+        <div class="dropdown">
+            <button class="dropbtn">Bab I: Emosi & Amarah ▾</button>
+            <div class="dropdown-content">
+                <a href="bab1.html#kekuatan" target="contentFrame">Kekuatan Sejati dalam Mengendalikan Amarah</a>
+                <a href="bab1.html#larangan" target="contentFrame">Larangan Marah sebagai Wasiat Nabi</a>
+                <a href="bab1.html#keutamaan-menahan" target="contentFrame">Keutamaan Menahan Amarah</a>
+                <a href="bab1.html#keutamaan-memaafkan" target="contentFrame">Keutamaan Memaafkan</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn">Bab II: Lisan & Ucapan ▾</button>
+            <div class="dropdown-content">
+                <a href="bab2.html#menjaga-lisan" target="contentFrame">Menjaga Lisan Cermin Keimanan</a>
+                <a href="bab2.html#bahaya-ucapan" target="contentFrame">Bahaya Ucapan & Keselamatan Akhirat</a>
+                <a href="bab2.html#meninggalkan-hal-sia-sia" target="contentFrame">Meninggalkan Hal yang Tidak Bermanfaat</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn">Bab III: Syahwat & Konsumsi ▾</button>
+            <div class="dropdown-content">
+                <a href="bab3.html#pernikahan-puasa" target="contentFrame">Pengendalian Syahwat (Nikah & Puasa)</a>
+                <a href="bab3.html#larangan-berlebihan" target="contentFrame">Larangan Berlebih-lebihan</a>
+                <a href="bab3.html#menjaga-perut" target="contentFrame">Menjaga Perut</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn">Bab IV: Nafsu & Orientasi ▾</button>
+            <div class="dropdown-content">
+                <a href="bab4.html#kecerdasan-hakiki" target="contentFrame">Kecerdasan Mengendalikan Hawa Nafsu</a>
+                <a href="bab4.html#zuhud" target="contentFrame">Zuhud terhadap Dunia</a>
+                <a href="bab4.html#bahaya-ketamakan" target="contentFrame">Bahaya Ketamakan</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn">Bab V: Kesabaran & Spiritual ▾</button>
+            <div class="dropdown-content">
+                <a href="bab5.html#kesabaran-sejati" target="contentFrame">Kesabaran saat Ujian Pertama</a>
+                <a href="bab5.html#puasa-sunnah" target="contentFrame">Pengendalian Emosi via Puasa Sunnah</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<div class="container">
+    <iframe src="cover.html" name="contentFrame"></iframe>
+</div>
+
+</body>
+</html>
